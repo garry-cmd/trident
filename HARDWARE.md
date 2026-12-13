@@ -153,7 +153,7 @@ Pinout (BCM), opto-isolated:
 2. **Order the 12V horn** + wire / fuses / terminals before any relay wiring. The horn
    *software* layer is built & bench-proven — only the physical horn + 12V wiring remain.
 3. **Wire the bench piezo to CH1 now** (wiring below) so the horn service can be proven aboard;
-   swap to the marine buzzer later. The horn *service* is not yet installed on the Pi (Todoist Now).
+   swap to the marine buzzer later. The horn *service* is not yet installed on the Pi (HQ backlog: Trident / Now).
 4. **Boat install:** Cerbo + BMV-712 (if ordered by Nov 13), wall-mount, marine buzzer.
 
 ---
